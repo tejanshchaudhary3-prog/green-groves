@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenGroves | Our Story & Commitment</title>
+  <meta name="description" content="Learn about GreenGroves, our organic farming practices, and our commitment to bringing local fresh produce to your table.">
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+  <!-- Sticky Header Navigation -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo" id="store-logo">
+        <img src="assets/favicon.svg" alt="GreenGroves Logo">
+        Green<span>Groves</span>
+      </a>
+
+      <!-- Navigation links -->
+      <nav class="nav-uiverse" id="main-navigation">
+        <div class="nav-container">
+          <a class="nav-btn" href="shop.html" id="nav-shop">Shop</a>
+          <a class="nav-btn" href="categories.html" id="nav-categories">Categories</a>
+          <a class="nav-btn active" href="about.html" id="nav-about">About Us</a>
+          
+          <svg class="nav-outline" overflow="visible" width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <rect class="nav-rect" x="0" y="0" width="100" height="100" fill="none" rx="12" ry="12" pathLength="100" />
+          </svg>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Search bar (Redirects to shop.html on Enter) -->
+        <div class="search-bar-container">
+          <svg class="search-icon" viewBox="0 0 24 24">
+            <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+          </svg>
+          <input type="text" id="search-input" class="search-bar" placeholder="Search fresh groceries...">
+        </div>
+
+        <!-- Light/Dark Mode Toggle -->
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode">
+          <svg id="theme-icon" viewBox="0 0 24 24">
+            <!-- Dynamically populated moon/sun SVG by app.js -->
+          </svg>
+        </button>
+
+        <!-- Shopping Cart Icon -->
+        <button class="icon-btn" id="cart-btn" aria-label="Open shopping cart">
+          <svg viewBox="0 0 24 24">
+            <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
+          </svg>
+          <span class="cart-count" id="cart-badge" style="display: none;">0</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="icon-btn" id="mobile-menu-toggle" aria-label="Toggle navigation menu">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Title section -->
+  <section style="padding: 120px 0 20px; background: linear-gradient(135deg, rgba(27,67,50,0.02) 0%, rgba(27,67,50,0.06) 100%);">
+    <div class="container" style="text-align: center;">
+      <h2 class="section-title">About GreenGroves</h2>
+      <p class="section-subtitle" style="margin-bottom: 0;">Our mission is healthy, fresh wellness for families</p>
+    </div>
+  </section>
+
+  <!-- Main Story Section -->
+  <section id="about" style="padding: 60px 0 100px; background-color: var(--bg-secondary);">
+    <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+      <div>
+        <h2 class="section-title" style="font-size:1.8rem;">Our Story & Commitment</h2>
+        <p style="color: var(--text-secondary); margin-top: 20px; font-size: 1.05rem;">
+          At GreenGroves, we believe that high-quality, nutritious food shouldn't be hard to find. Founded in 2021, our mission is to connect local chemical-free farms with our local community directly.
+        </p>
+        <p style="color: var(--text-secondary); margin-top: 16px; font-size: 1.05rem;">
+          We work closely with certified organic growers who employ sustainable farming practices. Every item in our catalog is hand-checked for ripeness, taste, and premium quality before it leaves our storefront.
+        </p>
+        
+        <div style="display: flex; gap: 30px; margin-top: 40px;">
+          <div>
+            <h4 style="font-size: 2.2rem; font-weight:800; color: var(--primary);">100%</h4>
+            <p style="font-size:0.85rem; text-transform:uppercase; color: var(--text-secondary);">Organic Sourced</p>
+          </div>
+          <div>
+            <h4 style="font-size: 2.2rem; font-weight:800; color: var(--primary);">24h</h4>
+            <p style="font-size:0.85rem; text-transform:uppercase; color: var(--text-secondary);">Farm to Table Delivery</p>
+          </div>
+          <div>
+            <h4 style="font-size: 2.2rem; font-weight:800; color: var(--primary);">15k+</h4>
+            <p style="font-size:0.85rem; text-transform:uppercase; color: var(--text-secondary);">Happy Customers</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: var(--card-shadow);">
+          <img style="width: 100%; display: block;" src="assets/hero-bg.png" alt="Organic farming harvesting fresh carrots and crops">
+          <div style="position: absolute; bottom: 0; left: 0; width: 100%; background: linear-gradient(transparent, rgba(27,67,50,0.9)); padding: 40px 30px; color: white;">
+            <p style="font-style: italic; font-size: 1.1rem; line-height: 1.5; font-weight: 300;">
+              "Fresh organic soil, natural sunlight, and a dedication to quality is what makes our produce taste the way nature intended."
+            </p>
+            <h5 style="margin-top: 10px; font-weight: 600; font-size: 0.95rem;">- Chief Agriculturist, GreenGroves</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-col">
+        <a href="index.html" class="footer-logo">
+          <img src="assets/favicon.svg" alt="GreenGroves Logo">
+          Green<span>Groves</span>
+        </a>
+        <p>Premium farm-fresh organic grocery store delivering nature's goodness right to your doorstep. Order online or visit our store.</p>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="shop.html">Store Shop</a></li>
+          <li><a href="categories.html">Product Categories</a></li>
+          <li><a href="about.html">Our Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Categories</h3>
+        <ul class="footer-links">
+          <li><a href="shop.html?category=fruits">Organic Fruits</a></li>
+          <li><a href="shop.html?category=vegetables">Fresh Vegetables</a></li>
+          <li><a href="shop.html?category=dairy">Pasture Dairy</a></li>
+          <li><a href="shop.html?category=bakery">Fresh Bakery</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Newsletter</h3>
+        <p>Subscribe to our newsletter to receive daily discounts and healthy organic lifestyle tips.</p>
+        <form class="newsletter-form">
+          <input type="email" class="newsletter-input" placeholder="Your Email Address" required>
+          <button type="submit" class="newsletter-btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 GreenGroves Organic Store. All rights reserved. Made with love for premium wellness.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

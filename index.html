@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>GreenGroves | Premium Organic Grocery Store</title>
+  <meta name="description" content="Shop fresh organic fruits, crisp vegetables, local dairy, and artisanal baked goods online at GreenGroves. Quick delivery to your doorstep.">
+  <meta name="keywords" content="organic groceries, fresh fruits, organic vegetables, online grocery store, dairy products, bakery items, healthy food">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+  <!-- Sticky Header Navigation -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo" id="store-logo">
+        <img src="assets/favicon.svg" alt="GreenGroves Logo">
+        Green<span>Groves</span>
+      </a>
+
+      <!-- Navigation links -->
+      <nav class="nav-uiverse" id="main-navigation">
+        <div class="nav-container">
+          <a class="nav-btn" href="shop.html" id="nav-shop">Shop</a>
+          <a class="nav-btn" href="categories.html" id="nav-categories">Categories</a>
+          <a class="nav-btn" href="about.html" id="nav-about">About Us</a>
+          
+          <svg class="nav-outline" overflow="visible" width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <rect class="nav-rect" x="0" y="0" width="100" height="100" fill="none" rx="12" ry="12" pathLength="100" />
+          </svg>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Search bar -->
+        <div class="search-bar-container">
+          <svg class="search-icon" viewBox="0 0 24 24">
+            <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+          </svg>
+          <input type="text" id="search-input" class="search-bar" placeholder="Search fresh groceries...">
+        </div>
+
+        <!-- Light/Dark Mode Toggle -->
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode">
+          <svg id="theme-icon" viewBox="0 0 24 24">
+            <!-- Dynamically populated moon/sun SVG by app.js -->
+          </svg>
+        </button>
+
+        <!-- Shopping Cart Icon -->
+        <button class="icon-btn" id="cart-btn" aria-label="Open shopping cart">
+          <svg viewBox="0 0 24 24">
+            <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
+          </svg>
+          <span class="cart-count" id="cart-badge" style="display: none;">0</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="icon-btn" id="mobile-menu-toggle" aria-label="Toggle navigation menu">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Fresh, Organic <span>Groceries</span> Delivered to Your Home</h1>
+        <p>We source the finest organic fruits, fresh farm vegetables, pure dairy products, and delicious artisanal bakery items daily. Healthier choices, made easy.</p>
+        <div class="hero-buttons">
+          <a href="shop.html" class="hero-animated-btn" id="hero-shop-btn">
+            <span class="text">
+              Shop Now
+              <svg style="width: 18px; height: 18px; fill: currentColor;" viewBox="0 0 24 24">
+                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+              </svg>
+            </span>
+            <span class="blob"></span>
+            <span class="blob"></span>
+            <span class="blob"></span>
+            <span class="blob"></span>
+          </a>
+          <a href="about.html" class="btn btn-secondary" id="hero-learn-btn">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-img-container">
+        <img class="hero-img" src="assets/hero-bg.png" alt="Fresh vegetable basket arrangement with morning sun rays">
+        <div class="hero-badge">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2L1 21h22L12 2zm0 4l7.53 13H4.47L12 6zm-1 4h2v4h-2v-4zm0 6h2v2h-2v-2z"/>
+          </svg>
+          <div class="hero-badge-text">
+            <h4>100% Organic</h4>
+            <p>Certified Fresh Products</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products Section -->
+  <section class="products" id="shop" style="padding-top: 60px;">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 40px;">
+        <h2 class="section-title">Featured Organic Produce</h2>
+        <p class="section-subtitle">Hand-picked fresh groceries trending this week</p>
+      </div>
+
+      <div class="products-grid" id="featured-grid">
+        <!-- Dynamically rendered via app.js -->
+      </div>
+      
+      <div style="text-align: center; margin-top: 50px;">
+        <a href="shop.html" class="btn btn-primary" style="padding: 14px 40px;">Explore Full Store Catalog</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sliding Cart Drawer Container -->
+  <div class="cart-drawer-backdrop" id="cart-drawer-backdrop">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <h2>
+          <svg viewBox="0 0 24 24">
+            <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
+          </svg>
+          Shopping Cart
+        </h2>
+        <button class="close-btn" id="close-cart" aria-label="Close shopping cart">&times;</button>
+      </div>
+      
+      <!-- Cart Items list -->
+      <div class="cart-items-container" id="cart-items">
+        <!-- Dynamically rendered via app.js -->
+      </div>
+
+      <!-- Total & Action in Cart -->
+      <div class="cart-footer">
+        <div class="cart-summary-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">$0.00</span>
+        </div>
+        <div class="cart-summary-row">
+          <span>Estimated Tax (5%)</span>
+          <span id="cart-tax">$0.00</span>
+        </div>
+        <div class="cart-summary-row total">
+          <span>Total</span>
+          <span id="cart-total">$0.00</span>
+        </div>
+        
+        <button class="checkout-btn" id="checkout-btn" disabled>
+          Proceed to Checkout
+          <svg viewBox="0 0 24 24">
+            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Quick View Modal -->
+  <div class="modal-backdrop" id="quickview-modal">
+    <div class="modal-content">
+      <div class="modal-close">
+        <button aria-label="Close modal">&times;</button>
+      </div>
+      <div id="quickview-body">
+        <!-- Dynamically loaded details via app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Dialog Modal -->
+  <div class="modal-backdrop" id="checkout-modal">
+    <div class="modal-content">
+      <!-- Content populated dynamically when opened -->
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section id="about" style="padding: 80px 0; background-color: var(--bg-secondary); border-top: 1px solid var(--border-color);">
+    <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+      <div>
+        <h2 class="section-title">Our Story & Commitment</h2>
+        <p style="color: var(--text-secondary); margin-top: 20px; font-size: 1.05rem;">
+          At GreenGroves, we believe that high-quality, nutritious food shouldn't be hard to find. Founded in 2021, our mission is to connect local chemical-free farms with our local community directly.
+        </p>
+        <p style="color: var(--text-secondary); margin-top: 16px; font-size: 1.05rem;">
+          We work closely with certified organic growers who employ sustainable farming practices. Every item in our catalog is hand-checked for ripeness, taste, and premium quality before it leaves our storefront.
+        </p>
+        
+        <div style="display: flex; gap: 30px; margin-top: 40px;">
+          <div>
+            <h4 style="font-size: 2.2rem; font-weight:800; color: var(--primary);">100%</h4>
+            <p style="font-size:0.85rem; text-transform:uppercase; color: var(--text-secondary);">Organic Sourced</p>
+          </div>
+          <div>
+            <h4 style="font-size: 2.2rem; font-weight:800; color: var(--primary);">24h</h4>
+            <p style="font-size:0.85rem; text-transform:uppercase; color: var(--text-secondary);">Farm to Table Delivery</p>
+          </div>
+          <div>
+            <h4 style="font-size: 2.2rem; font-weight:800; color: var(--primary);">15k+</h4>
+            <p style="font-size:0.85rem; text-transform:uppercase; color: var(--text-secondary);">Happy Customers</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: var(--card-shadow);">
+          <!-- Large commitment visualization/image -->
+          <img style="width: 100%; display: block;" src="assets/hero-bg.png" alt="Organic farming harvesting fresh carrots and crops">
+          <div style="position: absolute; bottom: 0; left: 0; width: 100%; background: linear-gradient(transparent, rgba(27,67,50,0.9)); padding: 40px 30px; color: white;">
+            <p style="font-style: italic; font-size: 1.1rem; line-height: 1.5; font-weight: 300;">
+              "Fresh organic soil, natural sunlight, and a dedication to quality is what makes our produce taste the way nature intended."
+            </p>
+            <h5 style="margin-top: 10px; font-weight: 600; font-size: 0.95rem;">- Chief Agriculturist, GreenGroves</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-col">
+        <a href="index.html" class="footer-logo">
+          <img src="assets/favicon.svg" alt="GreenGroves Logo">
+          Green<span>Groves</span>
+        </a>
+        <p>Premium farm-fresh organic grocery store delivering nature's goodness right to your doorstep. Order online or visit our store.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7c4.78-.75 8.44-4.9 8.44-9.9 0-5.53-4.5-10.02-10-10.02z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Twitter">
+            <svg viewBox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="shop.html">Store Shop</a></li>
+          <li><a href="categories.html">Product Categories</a></li>
+          <li><a href="about.html">Our Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Categories</h3>
+        <ul class="footer-links">
+          <li><a href="#categories" onclick="document.getElementById('cat-fruits').click();">Organic Fruits</a></li>
+          <li><a href="#categories" onclick="document.getElementById('cat-vegetables').click();">Fresh Vegetables</a></li>
+          <li><a href="#categories" onclick="document.getElementById('cat-dairy').click();">Pasture Dairy</a></li>
+          <li><a href="#categories" onclick="document.getElementById('cat-bakery').click();">Fresh Bakery</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Newsletter</h3>
+        <p>Subscribe to our newsletter to receive daily discounts and healthy organic lifestyle tips.</p>
+        <form class="newsletter-form">
+          <input type="email" class="newsletter-input" placeholder="Your Email Address" required>
+          <button type="submit" class="newsletter-btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 GreenGroves Organic Store. All rights reserved. Made with love for premium wellness.</p>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#67C23A"/>
+      <stop offset="100%" stop-color="#2E7D32"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(20, 10)">
+    <!-- G -->
+    <path d="M90 20 A70 70 0 1 0 90 160 L125 160 L125 120 L82 120"
+      fill="none"
+      stroke="#0B5D3B"
+      stroke-width="22"
+      stroke-linecap="round"
+      stroke-linejoin="round"/>
+    <!-- Leaves -->
+    <ellipse cx="70" cy="10" rx="16" ry="28" fill="url(#leaf)" transform="rotate(-25 70 10)"/>
+    <ellipse cx="105" cy="12" rx="16" ry="28" fill="#78BE20" transform="rotate(25 105 12)"/>
+    <!-- Field -->
+    <path d="M25 145 Q75 120 135 150" stroke="#66BB6A" stroke-width="8" fill="none"/>
+    <path d="M18 160 Q72 135 145 168" stroke="#43A047" stroke-width="8" fill="none"/>
+    <path d="M12 176 Q70 150 155 186" stroke="#2E7D32" stroke-width="8" fill="none"/>
+  </g>
+</svg>
